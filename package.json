@@ -2,6 +2,7 @@
   "name": "tree-sitter-gosum",
   "version": "1.0.0",
   "description": "go.sum grammar for tree-sitter",
+  "type": "module",
   "repository": "https://github.com/tree-sitter-grammars/tree-sitter-go-sum",
   "license": "MIT",
   "author": {
@@ -27,17 +28,18 @@
     "*.wasm"
   ],
   "dependencies": {
-    "node-addon-api": "^8.3.1",
+    "node-addon-api": "^8.5.0",
     "node-gyp-build": "^4.8.4"
   },
   "devDependencies": {
     "eslint": "^9.30.1",
     "eslint-config-treesitter": "^1.0.2",
     "prebuildify": "^6.0.1",
-    "tree-sitter-cli": "^0.25.6"
+    "tree-sitter": "^0.25.0",
+    "tree-sitter-cli": "^0.27.3"
   },
   "peerDependencies": {
-    "tree-sitter": "^0.22.4"
+    "tree-sitter": "^0.25.0"
   },
   "peerDependenciesMeta": {
     "tree-sitter": {
