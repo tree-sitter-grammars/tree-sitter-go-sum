@@ -6,12 +6,12 @@
       "camelcase": "GoSum",
       "title": "go.sum",
       "scope": "source.gosum",
-      "injection-regex": "^gosum$",
-      "class-name": "TreeSitterGoSum",
-      "highlights": "queries/highlights.scm",
       "file-types": [
         "go.sum"
-      ]
+      ],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^gosum$",
+      "class-name": "TreeSitterGoSum"
     }
   ],
   "metadata": {
@@ -26,5 +26,15 @@
     "links": {
       "repository": "https://github.com/tree-sitter-grammars/tree-sitter-go-sum"
     }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
   }
 }
